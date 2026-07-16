@@ -1,0 +1,235 @@
+/*
+ * FreshLauncher - Component Styles
+ * Styles for specific UI components
+ * ==========================================
+ */
+
+/* ============================= */
+/* SIDEBAR                       */
+/* ============================= */
+.sidebar {
+    -fx-background-color: rgba(26, 26, 46, 0.95);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 20, 0, 4, 0);
+}
+
+.sidebar-item {
+    -fx-background-radius: 10;
+    -fx-padding: 10 14;
+    -fx-cursor: hand;
+    -fx-transition: all 0.2s ease;
+}
+
+.sidebar-item:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.06);
+}
+
+.sidebar-item:active {
+    -fx-background-color: rgba(108, 99, 255, 0.3);
+}
+
+.sidebar-item .label {
+    -fx-text-fill: #A0A0C0;
+    -fx-font-size: 15px;
+}
+
+.sidebar-item:active .label {
+    -fx-text-fill: #F0F0FF;
+}
+
+/* ============================= */
+/* CARDS                         */
+/* ============================= */
+.modern-card {
+    -fx-background-color: rgba(30, 30, 58, 0.85);
+    -fx-background-radius: 16;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.25), 15, 0.3, 0, 4);
+    -fx-padding: 20;
+    -fx-transition: all 0.2s ease;
+}
+
+.modern-card:hover {
+    -fx-background-color: rgba(40, 40, 69, 0.9);
+    -fx-translate-y: -2;
+    -fx-effect: dropshadow(gaussian, rgba(108, 99, 255, 0.15), 20, 0.3, 0, 6);
+}
+
+.modern-card .card-title {
+    -fx-font-size: 14px;
+    -fx-text-fill: #A0A0C0;
+    -fx-font-weight: 600;
+}
+
+.modern-card .card-value {
+    -fx-font-size: 24px;
+    -fx-text-fill: #F0F0FF;
+    -fx-font-weight: bold;
+}
+
+/* ============================= */
+/* BUTTONS                       */
+/* ============================= */
+.btn-primary {
+    -fx-background-color: linear-gradient(135deg, #6C63FF, #8B85FF);
+    -fx-background-radius: 12;
+    -fx-text-fill: white;
+    -fx-font-weight: 600;
+    -fx-font-size: 14px;
+    -fx-padding: 12 28;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(108, 99, 255, 0.3), 15, 0.3, 0, 4);
+    -fx-transition: all 0.2s ease;
+}
+
+.btn-primary:hover {
+    -fx-effect: dropshadow(gaussian, rgba(108, 99, 255, 0.5), 25, 0.4, 0, 6);
+    -fx-translate-y: -1;
+}
+
+.btn-primary:pressed {
+    -fx-translate-y: 0;
+    -fx-effect: dropshadow(gaussian, rgba(108, 99, 255, 0.2), 10, 0.2, 0, 2);
+}
+
+.btn-secondary {
+    -fx-background-color: rgba(255, 255, 255, 0.08);
+    -fx-background-radius: 12;
+    -fx-text-fill: #F0F0FF;
+    -fx-font-weight: 500;
+    -fx-font-size: 14px;
+    -fx-padding: 12 28;
+    -fx-cursor: hand;
+    -fx-border-color: rgba(255, 255, 255, 0.15);
+    -fx-border-radius: 12;
+    -fx-border-width: 1;
+    -fx-transition: all 0.2s ease;
+}
+
+.btn-secondary:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.12);
+    -fx-border-color: rgba(255, 255, 255, 0.25);
+}
+
+.btn-success {
+    -fx-background-color: #00D1B2;
+    -fx-background-radius: 12;
+    -fx-text-fill: white;
+    -fx-font-weight: 600;
+    -fx-padding: 12 28;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0, 209, 178, 0.3), 15, 0.3, 0, 4);
+    -fx-transition: all 0.2s ease;
+}
+
+.btn-danger {
+    -fx-background-color: #FF6B6B;
+    -fx-background-radius: 12;
+    -fx-text-fill: white;
+    -fx-font-weight: 600;
+    -fx-padding: 12 28;
+    -fx-cursor: hand;
+    -fx-transition: all 0.2s ease;
+}
+
+/* ============================= */
+/* STATUS INDICATOR              */
+/* ============================= */
+.status-online {
+    -fx-text-fill: #00D1B2;
+}
+
+.status-offline {
+    -fx-text-fill: #6B6B8C;
+}
+
+.status-warning {
+    -fx-text-fill: #FFD93D;
+}
+
+.status-error {
+    -fx-text-fill: #FF6B6B;
+}
+
+/* ============================= */
+/* BADGE                         */
+/* ============================= */
+.badge {
+    -fx-background-color: #6C63FF;
+    -fx-background-radius: 10;
+    -fx-text-fill: white;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-padding: 2 8;
+}
+
+.badge-success {
+    -fx-background-color: #00D1B2;
+}
+
+.badge-warning {
+    -fx-background-color: #FFD93D;
+    -fx-text-fill: #1A1A2E;
+}
+
+/* ============================= */
+/* BANNER                        */
+/* ============================= */
+.banner {
+    -fx-background-radius: 20;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 30, 0.3, 0, 8);
+}
+
+/* ============================= */
+/* MODAL / DIALOG               */
+/* ============================= */
+.modal-background {
+    -fx-background-color: rgba(0, 0, 0, 0.6);
+}
+
+.modal-content {
+    -fx-background-color: #1A1A2E;
+    -fx-background-radius: 20;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 30, 0.4, 0, 10);
+}
+
+/* ============================= */
+/* NAVIGATION TABS              */
+/* ============================= */
+.nav-tab {
+    -fx-background-color: transparent;
+    -fx-background-radius: 8;
+    -fx-text-fill: #A0A0C0;
+    -fx-padding: 8 16;
+    -fx-cursor: hand;
+    -fx-transition: all 0.2s ease;
+}
+
+.nav-tab:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.06);
+}
+
+.nav-tab:selected {
+    -fx-background-color: rgba(108, 99, 255, 0.2);
+    -fx-text-fill: #F0F0FF;
+}
+
+/* ============================= */
+/* INPUT GROUP                  */
+/* ============================= */
+.input-group {
+    -fx-spacing: 8;
+}
+
+.input-group .label {
+    -fx-text-fill: #A0A0C0;
+    -fx-font-size: 12px;
+    -fx-font-weight: 500;
+}
+
+/* ============================= */
+/* DIVIDER                      */
+/* ============================= */
+.divider {
+    -fx-background-color: rgba(255, 255, 255, 0.06);
+    -fx-min-height: 1;
+    -fx-max-height: 1;
+}

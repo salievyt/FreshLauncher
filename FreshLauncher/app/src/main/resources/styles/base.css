@@ -1,0 +1,272 @@
+/*
+ * FreshLauncher - Base Styles
+ * Modern Minecraft Launcher with Glass Morphism Design
+ * =====================================================
+ */
+
+/* Root Variables */
+.root {
+    /* Font settings */
+    -fx-font-family: 'Inter', 'Segoe UI', 'SF Pro Display', -apple-system, sans-serif;
+    -fx-font-size: 14px;
+
+    /* Background */
+    -fx-background-color: #0F0F1A;
+
+    /* Selection */
+    -fx-accent: #6C63FF;
+    -fx-focus-color: #6C63FF;
+    -fx-faint-focus-color: rgba(108, 99, 255, 0.2);
+
+    /* Scrollbar */
+    -fx-scrollbar-background: transparent;
+    -fx-scrollbar-thumb: rgba(255, 255, 255, 0.1);
+    -fx-scrollbar-thumb-hover: rgba(255, 255, 255, 0.2);
+}
+
+/* ============================= */
+/* SCROLLPANE                     */
+/* ============================= */
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 0;
+}
+
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-pref-width: 8px;
+    -fx-padding: 0;
+}
+
+.scroll-pane .scroll-bar:vertical .track {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-background-radius: 4;
+}
+
+.scroll-pane .scroll-bar:vertical .thumb {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    -fx-background-radius: 4;
+    -fx-border-color: transparent;
+}
+
+.scroll-pane .scroll-bar:vertical .thumb:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.2);
+}
+
+.scroll-pane .scroll-bar:vertical .increment-button,
+.scroll-pane .scroll-bar:vertical .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+    -fx-pref-height: 0;
+}
+
+.scroll-pane .scroll-bar:horizontal {
+    -fx-background-color: transparent;
+    -fx-pref-height: 0;
+}
+
+/* ============================= */
+/* TEXT FIELD & TEXT AREA        */
+/* ============================= */
+.text-field {
+    -fx-background-color: rgba(255, 255, 255, 0.06);
+    -fx-background-radius: 10;
+    -fx-text-fill: #F0F0FF;
+    -fx-prompt-text-fill: #6B6B8C;
+    -fx-border-color: rgba(255, 255, 255, 0.1);
+    -fx-border-radius: 10;
+    -fx-padding: 10 14;
+    -fx-font-size: 14px;
+}
+
+.text-field:focused {
+    -fx-background-color: rgba(108, 99, 255, 0.1);
+    -fx-border-color: #6C63FF;
+}
+
+/* ============================= */
+/* COMBO BOX                     */
+/* ============================= */
+.combo-box {
+    -fx-background-color: rgba(255, 255, 255, 0.06);
+    -fx-background-radius: 10;
+    -fx-border-color: rgba(255, 255, 255, 0.1);
+    -fx-border-radius: 10;
+    -fx-padding: 4 8;
+}
+
+.combo-box .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #F0F0FF;
+    -fx-padding: 8 12;
+}
+
+.combo-box .arrow {
+    -fx-background-color: #A0A0C0;
+}
+
+.combo-box .arrow-button {
+    -fx-background-color: transparent;
+}
+
+.combo-box-popup .list-view {
+    -fx-background-color: #1A1A2E;
+    -fx-background-radius: 12;
+    -fx-border-color: rgba(255, 255, 255, 0.1);
+    -fx-border-radius: 12;
+    -fx-padding: 4;
+}
+
+.combo-box-popup .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #F0F0FF;
+    -fx-padding: 8 14;
+    -fx-background-radius: 8;
+}
+
+.combo-box-popup .list-cell:hover {
+    -fx-background-color: rgba(108, 99, 255, 0.15);
+}
+
+.combo-box-popup .list-cell:selected {
+    -fx-background-color: rgba(108, 99, 255, 0.3);
+}
+
+/* ============================= */
+/* SLIDER                        */
+/* ============================= */
+.slider {
+    -fx-pref-height: 40;
+}
+
+.slider .track {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    -fx-background-radius: 4;
+    -fx-pref-height: 6;
+}
+
+.slider .thumb {
+    -fx-background-color: #6C63FF;
+    -fx-background-radius: 50%;
+    -fx-pref-width: 18;
+    -fx-pref-height: 18;
+    -fx-effect: dropshadow(gaussian, rgba(108, 99, 255, 0.4), 10, 0.3, 0, 2);
+}
+
+.slider .thumb:hover {
+    -fx-background-color: #8B85FF;
+}
+
+.slider .colored-track {
+    -fx-background-color: #6C63FF;
+    -fx-background-radius: 4;
+}
+
+.slider .axis {
+    -fx-tick-label-fill: #6B6B8C;
+    -fx-tick-label-font-size: 11px;
+}
+
+/* ============================= */
+/* CHECK BOX                     */
+/* ============================= */
+.check-box {
+    -fx-text-fill: #F0F0FF;
+}
+
+.check-box .box {
+    -fx-background-color: rgba(255, 255, 255, 0.08);
+    -fx-background-radius: 6;
+    -fx-border-color: rgba(255, 255, 255, 0.15);
+    -fx-border-radius: 6;
+    -fx-padding: 4;
+}
+
+.check-box:selected .box {
+    -fx-background-color: #6C63FF;
+    -fx-border-color: #6C63FF;
+}
+
+.check-box:selected .mark {
+    -fx-background-color: white;
+}
+
+/* ============================= */
+/* RADIO BUTTON                  */
+/* ============================= */
+.radio-button {
+    -fx-text-fill: #F0F0FF;
+}
+
+.radio-button .radio {
+    -fx-background-color: rgba(255, 255, 255, 0.08);
+    -fx-border-color: rgba(255, 255, 255, 0.15);
+    -fx-border-radius: 50%;
+}
+
+.radio-button:selected .radio {
+    -fx-background-color: #6C63FF;
+    -fx-border-color: #6C63FF;
+}
+
+.radio-button:selected .dot {
+    -fx-background-color: white;
+}
+
+/* ============================= */
+/* TOOLTIP                       */
+/* ============================= */
+.tooltip {
+    -fx-background-color: #1A1A2E;
+    -fx-background-radius: 8;
+    -fx-text-fill: #F0F0FF;
+    -fx-font-size: 12px;
+    -fx-padding: 8 12;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 15, 0.3, 0, 4);
+}
+
+/* ============================= */
+/* PROGRESS BAR                  */
+/* ============================= */
+.progress-bar {
+    -fx-background-color: rgba(255, 255, 255, 0.05);
+    -fx-background-radius: 4;
+}
+
+.progress-bar .bar {
+    -fx-background-color: #6C63FF;
+    -fx-background-radius: 4;
+}
+
+/* ============================= */
+/* LABEL                         */
+/* ============================= */
+.label {
+    -fx-text-fill: #F0F0FF;
+}
+
+/* ============================= */
+/* SEPARATOR                     */
+/* ============================= */
+.separator .line {
+    -fx-background-color: rgba(255, 255, 255, 0.06);
+    -fx-pref-height: 1;
+}
+
+/* ============================= */
+/* MISC                          */
+/* ============================= */
+.edge-to-edge {
+    -fx-background-color: transparent;
+}
+
+.edge-to-edge > .viewport {
+    -fx-background-color: transparent;
+}

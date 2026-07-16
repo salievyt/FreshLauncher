@@ -1,0 +1,50 @@
+/*
+ * FreshLauncher - Light Theme Styles
+ * Clean light theme alternative
+ * ==========================================
+ */
+
+.root {
+    -fx-base: #F5F5FA;
+    -fx-background: #F5F5FA;
+    -fx-control-inner-background: #FFFFFF;
+    -fx-dark-text-color: #1A1A2E;
+    -fx-mid-text-color: #4A4A6A;
+    -fx-light-text-color: #6B6B8C;
+    -fx-accent: #6C63FF;
+    -fx-focus-color: #6C63FF;
+}
+
+.main-content {
+    -fx-background-color: linear-gradient(to bottom, #F5F5FA 0%, #EBEBF5 100%);
+}
+
+.glass-panel {
+    -fx-background-color: rgba(255, 255, 255, 0.45);
+    -fx-background-radius: 16;
+    -fx-border-color: rgba(0, 0, 0, 0.06);
+    -fx-border-radius: 16;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.08), 20, 0.2, 0, 4);
+}
+
+.glass-card-light {
+    -fx-background-color: rgba(255, 255, 255, 0.85);
+    -fx-background-radius: 16;
+    -fx-border-color: rgba(0, 0, 0, 0.06);
+    -fx-border-radius: 16;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.08), 15, 0.2, 0, 4);
+}
+
+.sidebar-light {
+    -fx-background-color: rgba(255, 255, 255, 0.95);
+    -fx-border-color: rgba(0, 0, 0, 0.05);
+    -fx-border-width: 0 1 0 0;
+}
+
+.status-bar {
+    -fx-background-color: rgba(245, 245, 250, 0.8);
+    -fx-border-color: rgba(0, 0, 0, 0.05);
+    -fx-border-width: 1 0 0 0;
+}

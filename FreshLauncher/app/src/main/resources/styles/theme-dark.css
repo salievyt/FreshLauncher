@@ -1,0 +1,141 @@
+/*
+ * FreshLauncher - Dark Theme Styles
+ * Complete dark theme with glass morphism
+ * ==========================================
+ */
+
+.root {
+    -fx-base: #0F0F1A;
+    -fx-background: #0F0F1A;
+    -fx-control-inner-background: #1A1A2E;
+    -fx-dark-text-color: #F0F0FF;
+    -fx-mid-text-color: #A0A0C0;
+    -fx-light-text-color: #6B6B8C;
+    -fx-accent: #6C63FF;
+    -fx-focus-color: #6C63FF;
+}
+
+/* Background gradient for main content */
+.main-content {
+    -fx-background-color: linear-gradient(to bottom, #0F0F1A 0%, #1A1A2E 100%);
+}
+
+/* Glass morphism panel */
+.glass-panel {
+    -fx-background-color: rgba(26, 26, 46, 0.45);
+    -fx-background-radius: 16;
+    -fx-border-color: rgba(255, 255, 255, 0.08);
+    -fx-border-radius: 16;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 20, 0.3, 0, 4);
+}
+
+/* Card with stronger glass effect */
+.glass-card-dark {
+    -fx-background-color: rgba(30, 30, 58, 0.85);
+    -fx-background-radius: 16;
+    -fx-border-color: rgba(255, 255, 255, 0.06);
+    -fx-border-radius: 16;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.25), 15, 0.3, 0, 4);
+}
+
+/* Sidebar specific */
+.sidebar-dark {
+    -fx-background-color: rgba(15, 15, 26, 0.95);
+    -fx-border-color: rgba(255, 255, 255, 0.05);
+    -fx-border-width: 0 1 0 0;
+}
+
+/* Status bar */
+.status-bar {
+    -fx-background-color: rgba(10, 10, 20, 0.8);
+    -fx-border-color: rgba(255, 255, 255, 0.05);
+    -fx-border-width: 1 0 0 0;
+}
+
+/* Banner gradient */
+.banner-gradient {
+    -fx-background-color: linear-gradient(
+        135deg,
+        rgba(108, 99, 255, 0.4) 0%,
+        rgba(0, 209, 178, 0.1) 50%,
+        rgba(255, 107, 107, 0.2) 100%
+    );
+    -fx-background-radius: 20;
+}
+
+/* Scrollbar dark theme */
+.scroll-bar {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    -fx-background-radius: 4;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Menu styling */
+.menu-bar {
+    -fx-background-color: #0F0F1A;
+    -fx-border-color: rgba(255, 255, 255, 0.05);
+    -fx-border-width: 0 0 1 0;
+}
+
+.menu .label {
+    -fx-text-fill: #A0A0C0;
+}
+
+.menu:hover, .menu:showing {
+    -fx-background-color: rgba(255, 255, 255, 0.06);
+}
+
+.menu-item {
+    -fx-background-color: transparent;
+}
+
+.menu-item .label {
+    -fx-text-fill: #F0F0FF;
+}
+
+.menu-item:focused {
+    -fx-background-color: rgba(108, 99, 255, 0.2);
+}
+
+.context-menu {
+    -fx-background-color: #1A1A2E;
+    -fx-background-radius: 12;
+    -fx-border-color: rgba(255, 255, 255, 0.1);
+    -fx-border-radius: 12;
+    -fx-padding: 4;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 20, 0.3, 0, 8);
+}
+
+/* Dialog styling */
+.dialog-pane {
+    -fx-background-color: #1A1A2E;
+    -fx-background-radius: 20;
+}
+
+.dialog-pane .header-panel {
+    -fx-background-color: transparent;
+}
+
+.dialog-pane .content {
+    -fx-text-fill: #A0A0C0;
+}
+
+/* Alert styling */
+.alert.confirmation.dialog-pane,
+.alert.error.dialog-pane,
+.alert.information.dialog-pane,
+.alert.warning.dialog-pane {
+    -fx-background-color: #1A1A2E;
+    -fx-background-radius: 20;
+    -fx-border-color: rgba(255, 255, 255, 0.1);
+    -fx-border-radius: 20;
+}

@@ -1,0 +1,73 @@
+[package]
+name = "freshlauncher-backend"
+version = "2.0.0"
+edition = "2021"
+description = "FreshLauncher Backend — local logic layer + REST API for Minecraft launcher"
+
+[[bin]]
+name = "freshlauncher-api"
+path = "src/main.rs"
+# The binary depends on this same crate as a library
+
+[lib]
+name = "freshlauncher_backend"
+path = "src/lib.rs"
+
+[dependencies]
+# Async runtime
+tokio = { version = "1.40", features = ["full"] }
+
+# Async streams
+futures = "0.3"
+
+# HTTP client
+reqwest = { version = "0.12", features = ["json", "rustls-tls", "stream"] }
+
+# HTTP server (REST API)
+axum = "0.7"
+tower-http = { version = "0.5", features = ["cors", "fs"] }
+tower = "0.4"
+
+# Serialization
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# Database
+rusqlite = { version = "0.32", features = ["bundled"] }
+
+# Hashing (SHA1 for Mojang, SHA-256 for launcher)
+sha1 = "0.10"
+sha2 = "0.10"
+hex = "0.4"
+
+# Archive handling (natives extraction)
+zip = "0.6"
+tar = "0.4"
+flate2 = "1.0"
+
+# Logging
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+# Error handling
+thiserror = "2.0"
+anyhow = "1.0"
+
+# Utilities
+uuid = { version = "1.11", features = ["v4"] }
+chrono = { version = "0.4", features = ["serde"] }
+url = "2.5"
+itertools = "0.13"
+
+# Process management
+libc = "0.2"
+
+[dev-dependencies]
+tempfile = "3.13"
+mockito = "1.5"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = "symbols"

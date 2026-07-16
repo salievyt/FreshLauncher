@@ -1,0 +1,181 @@
+/*
+ * FreshLauncher - Animation Styles
+ * Smooth CSS animations and transitions
+ * ==========================================
+ */
+
+/* ============================= */
+/* FADE ANIMATIONS               */
+/* ============================= */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* ============================= */
+/* SCALE ANIMATIONS              */
+/* ============================= */
+@keyframes scaleIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes scaleBounce {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+/* ============================= */
+/* GLOW EFFECTS                  */
+/* ============================= */
+@keyframes glowPulse {
+    0% {
+        box-shadow: 0 0 5px rgba(108, 99, 255, 0.2);
+    }
+    50% {
+        box-shadow: 0 0 20px rgba(108, 99, 255, 0.4);
+    }
+    100% {
+        box-shadow: 0 0 5px rgba(108, 99, 255, 0.2);
+    }
+}
+
+@keyframes glowPulseAccent {
+    0% {
+        box-shadow: 0 0 5px rgba(0, 209, 178, 0.2);
+    }
+    50% {
+        box-shadow: 0 0 20px rgba(0, 209, 178, 0.4);
+    }
+    100% {
+        box-shadow: 0 0 5px rgba(0, 209, 178, 0.2);
+    }
+}
+
+/* ============================= */
+/* GLASS MORPHISM EFFECTS        */
+/* ============================= */
+.glass {
+    -fx-background-color: rgba(26, 26, 46, 0.45);
+    -fx-background-radius: 16;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 15, 0.3, 0, 4);
+}
+
+.glass-light {
+    -fx-background-color: rgba(255, 255, 255, 0.06);
+    -fx-background-radius: 16;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.15), 10, 0.2, 0, 2);
+}
+
+.glass-card {
+    -fx-background-color: rgba(30, 30, 58, 0.85);
+    -fx-background-radius: 16;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.25), 15, 0.3, 0, 4);
+}
+
+/* ============================= */
+/* HOVER TRANSITIONS             */
+/* ============================= */
+.hover-lift {
+    -fx-transition: all 0.2s ease;
+}
+
+.hover-lift:hover {
+    -fx-translate-y: -2;
+    -fx-effect: dropshadow(gaussian, rgba(108, 99, 255, 0.3), 20, 0.3, 0, 6);
+}
+
+.hover-glow:hover {
+    -fx-effect: dropshadow(gaussian, rgba(108, 99, 255, 0.4), 20, 0.4, 0, 0);
+}
+
+/* ============================= */
+/* SPINNER / LOADING             */
+/* ============================= */
+@keyframes spin {
+    from { -fx-rotate: 0; }
+    to { -fx-rotate: 360; }
+}
+
+.loading-spinner {
+    -fx-animation: spin 1s linear infinite;
+}
+
+/* ============================= */
+/* SLIDE TRANSITIONS            */
+/* ============================= */
+.slide-in-right {
+    -fx-transition: translate-x 0.3s ease, opacity 0.3s ease;
+}
+
+/* ============================= */
+/* PULSE ANIMATION               */
+/* ============================= */
+@keyframes pulse {
+    0% { opacity: 1; }
+    50% { opacity: 0.6; }
+    100% { opacity: 1; }
+}
+
+.pulse {
+    -fx-animation: pulse 2s ease-in-out infinite;
+}
+
+/* ============================= */
+/* SHIMMER LOADING EFFECT       */
+/* ============================= */
+@keyframes shimmer {
+    0% { -fx-background-position: -200% 0; }
+    100% { -fx-background-position: 200% 0; }
+}
+
+.shimmer {
+    -fx-background: linear-gradient(
+        90deg,
+        rgba(255, 255, 255, 0.03) 25%,
+        rgba(255, 255, 255, 0.08) 50%,
+        rgba(255, 255, 255, 0.03) 75%
+    );
+    -fx-background-size: 200% 100%;
+    -fx-animation: shimmer 1.5s ease-in-out infinite;
+}
